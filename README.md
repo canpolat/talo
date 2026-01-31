@@ -9,7 +9,7 @@ But you can define your own document types.
 Listing and export features set talo apart from similar tools.
 
 If you are not familiar with ADRs or RFCs, this blog post offers a brief introduction:
-[Documenting Design Decisions using RFCs and ADRs](https://brunoscheufler.com/blog/2020-07-04-documenting-design-decisions-using-rfcs-and-adrs)
+[Documenting Design Decisions using RFCs and ADRs](https://brunoscheufler.com/2020-07-04-documenting-design-decisions-using-rfcs-and-adrs)
 
 <div align="center" style="text-align: center;">
 
